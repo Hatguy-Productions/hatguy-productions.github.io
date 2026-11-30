@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.hatguy_productions.twa",
+    "sha256_cert_fingerprints": ["42:C2:FE:F4:10:88:D7:4F:EB:BA:F0:B7:A8:07:91:B6:A4:9D:3C:7A:2E:F4:8B:C3:F2:5C:8A:58:86:3C:2A:71"]
+  }
+}]
